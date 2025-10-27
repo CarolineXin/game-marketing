@@ -1,0 +1,66 @@
+/* 按钮容器 */
+.banner-buttons {
+    display: flex;
+    gap: 40px;       /* 按钮间距 */
+    justify-content: center;
+    flex-wrap: nowrap;  /* 永不换行 */
+    align-items: center;
+}
+
+.btn-blue, .btn-secondary {
+    display: inline-block;
+    white-space: nowrap; /* 确保按钮文字不换行 */
+}
+
+/* 你的原有按钮样式保持不变 */
+
+/* 主按钮 */
+.btn-blue {
+    display: inline-block;
+    padding: 16px 42px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(135deg, #4f8ef7, #1a6ef8);
+    border: none;
+    border-radius: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.btn-blue:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.4);
+    background: linear-gradient(135deg, #1a6ef8, #4f8ef7);
+}
+
+/* 次按钮 - 白字 + 半透明暗底 + 柔光 */
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 38px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff; 
+    background: rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.btn-secondary:hover {
+    transform: translateY(-3px) scale(1.03);
+    background: rgba(0, 0, 0, 0.35);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+}
+
+/* 响应式：小屏幕下自动换行为垂直排列 */
+@media screen and (max-width: 768px) {
+    .banner-buttons {
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+    }
+}
